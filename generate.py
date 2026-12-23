@@ -21,7 +21,7 @@ from brandkit import export, svg
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 NAME = "uflosc"
-CLAIM = "One cloud. Any hardware."
+CLAIM = "One way to run every machine and every cloud."
 
 NIGHT = "#0B0F1A"         # night – backgrounds
 PAPER = "#E6EDF3"         # band and text on dark
@@ -160,7 +160,7 @@ def social():
                + placed(mark(), 260, 320, 340) +
                f'<text x="480" y="182" font-family="{MONO}" font-size="26" fill="{REED}">$ {NAME} --about</text>'
                f'<g transform="translate(480 205) scale(1.7)">{body}</g>'
-               f'<text x="480" y="424" font-family="{MONO}" font-size="28" fill="{PAPER}">{CLAIM}</text>'
+               f'<text x="480" y="424" font-family="{MONO}" font-size="24" fill="{PAPER}">{CLAIM}</text>'
                f'<text x="480" y="466" font-family="{MONO}" font-size="24" fill="{REED}">// free software · a falkOSS project</text>',
                (1280, 640))
 

@@ -12,7 +12,7 @@ Every falkOSS project has its own name, logo, colours and look; falkOSS appears 
   `#FFD494` as the one accent. On light grounds band and text are ink `#14202B` and the virtual machines amber
   `#E5A03A`; the accent as text or line there is `#A8650A` (4.6 : 1 on white).
 - **Wordmark:** Tomorrow SemiBold (`fonts/`, SIL OFL 1.1) as outlines, always lowercase.
-- **Claim:** One cloud. Any hardware.
+- **Claim:** One way to run every machine and every cloud.
 
 Everything here is generated: edit `generate.py` (the drawing) – `brandkit.py` (the export) stays as it is – then run
 `python3 generate.py` (needs `rsvg-convert` from Homebrew `librsvg` and `fontTools`: `pip install fonttools`). It writes
