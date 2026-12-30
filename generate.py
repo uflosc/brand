@@ -2,9 +2,9 @@
 # SPDX-License-Identifier: MIT
 """Generates the uflosc brand kit: master SVGs, PNG exports, favicon.ico and the website's head icons.
 
-The mark is a U made of one folded iron band. It holds two servers (steel blue) and, above them, virtual machines of
-different sizes that glow like windows in a city at night. The wordmark is Tomorrow SemiBold (SIL OFL), turned into
-outlines here (fontTools), so it needs no font where it is shown.
+The mark is a U made of one folded iron band. It holds two servers (steel blue) and, above them, virtual machines
+and containers of different sizes (window light). The wordmark is Tomorrow SemiBold (SIL OFL), turned into outlines
+here (fontTools), so it needs no font where it is shown.
 
 Needs rsvg-convert (Homebrew: librsvg) and fontTools (pip install fonttools). Run from anywhere:
     python3 generate.py

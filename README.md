@@ -4,9 +4,11 @@ Every falkOSS project has its own name, logo, colours and look; falkOSS appears 
 
 ## The design
 
-- **Mark – a U of folded iron.** One heavy band, bent four times like a horseshoe, carries everything. At the bottom sit
-  two servers with their lights on: the hardware. Above them stand virtual machines of different sizes, glowing like
-  windows in a city at night. Different machines, one cloud. The folds are gaps, so any background shows through.
+- **Mark – a U of folded iron.** One heavy band, bent four times like a horseshoe, closes around everything like a hand. U
+  as in "you": it is your own cloud. At the bottom sit two servers with their lights on: the hardware itself, on which
+  uflosc can be the system. Above them stand virtual machines and containers of different sizes – a relative of the
+  signs of container software, only that the boxes are held here and not carried. The folds are gaps, so any background
+  shows through.
 - **Small mark (16–48 px):** the band without folds, two virtual machines, no lights – also the favicon.
 - **Colours:** night `#0B0F1A`, paper `#E6EDF3` for band and text, steel blue `#465680` for the hardware and window light
   `#FFD494` as the one accent. On light grounds band and text are ink `#14202B` and the virtual machines amber
